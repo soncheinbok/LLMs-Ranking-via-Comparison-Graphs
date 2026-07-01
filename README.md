@@ -1,6 +1,4 @@
-# Ranking Open Code
-
-Minimal reproducibility package for prompt perturbation, pairwise ranking generation, and fixed-20 statistical analysis. No data or generated outputs are included.
+Open code for prompt perturbation, pairwise ranking generation, and fixed-20 statistical analysis. No data or generated outputs are included.
 
 ## Layout
 
