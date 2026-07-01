@@ -1,9 +1,9 @@
-Open code for prompt perturbation, pairwise ranking generation, and fixed-20 statistical analysis. No data or generated outputs are included.
+Open code for prompt perturbation, pairwise ranking generation, and fixed-20 statistical analysis.
 
 ## Layout
 
 - `data_generation/`: scripts for benchmark conversion, prompt perturbation, target-model response sampling, and pairwise judging.
-- `statistical_analysis/`: fixed-20 ranking and graph-statistics analysis scripts.
+- `statistical_analysis/`: Ranking and graph-statistics analysis scripts.
 - `data/`: empty working directory for input data and generated outputs.
 - `API_KEYS.env`: fill in API keys and optional local model paths.
 - `run_reproduce.sh`: one-command entry point.
