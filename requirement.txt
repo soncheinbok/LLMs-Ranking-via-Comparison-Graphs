@@ -1,0 +1,14 @@
+aiohttp
+requests
+numpy
+scipy
+matplotlib
+psutil
+torch
+transformers
+accelerate
+sentencepiece
+protobuf
+
+# Optional: install this only if you run Prometheus with PROMETHEUS_BACKEND=vllm.
+# vllm
